@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        .parent {
+display: grid;
+grid-template-columns: repeat(9, 1fr);
+grid-template-rows: repeat(16, 1fr);
+grid-column-gap: 12px;
+grid-row-gap: 12px;
+height: 100vh;
+}
+
+    .div1 { grid-area: 1 / 1 / 6 / 5; 
+    background-color: lightblue;
+    }
+    .div2 { grid-area: 1 / 5 / 4 / 8; 
+    background-color: lightgreen;
+    }
+    .div3 { grid-area: 4 / 5 / 6 / 8; 
+    background-color: lightcoral;
+    }
+   .div4 { grid-area: 1 / 8 / 3 / 10; 
+    background-color: lightcyan;
+}
+   .div5 { grid-area: 3 / 8 / 6 / 10; 
+    background-color: lightgrey;
+}
+   .div6 { grid-area: 6 / 1 / 8 / 10; 
+    background-color: lightpink;
+}
+   .div7 { grid-area: 8 / 1 / 11 / 4; 
+    background-color: lightgoldenrodyellow;
+}
+   .div8 { grid-area: 8 / 4 / 11 / 7; 
+    background-color: lightsalmon;
+}
+  .div9 { grid-area: 8 / 7 / 11 / 10; 
+    background-color: lightseagreen;
+}
+ .div10 { grid-area: 11 / 1 / 14 / 4; 
+    background-color: lightskyblue;
+}
+ .div11 { grid-area: 14 / 1 / 17 / 4; 
+    background-color: lightsteelblue;
+}
+.div12 { grid-area: 11 / 7 / 14 / 10; 
+    background-color: lightslategray;
+}
+.div13 { grid-area: 14 / 7 / 17 / 10; 
+    background-color: lightyellow;
+}
+ .div14 { grid-area: 11 / 4 / 17 / 7; 
+    background-color: lightgray;
+}
+    </style>
+</head>
+<body>
+<div class="parent">
+<div class="div1"> a</div>
+<div class="div2"> a</div>
+<div class="div3"> a</div>
+<div class="div4"> a</div>
+<div class="div5"> a</div>
+<div class="div6"> a</div>
+<div class="div7"> a</div>
+<div class="div8"> a</div>
+<div class="div9"> a</div>
+<div class="div10">a </div>
+<div class="div11">a </div>
+<div class="div12">a </div>
+<div class="div13">a </div>
+<div class="div14">a </div>
+</div>
+</body>
+</html>
